@@ -1,8 +1,6 @@
 # Munshi
 AI helps teachers check answer sheets. AI suggests, the teacher decides.
 
-PRD: https://claude.ai/artifact/Ejesde7Kqx1KkRYgKdHYU9
-
 ## Start
 1. `cp .env.example .env` and add your keys.
 2. `docker compose up -d` (PostgreSQL + Redis)
